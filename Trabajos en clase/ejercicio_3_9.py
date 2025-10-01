@@ -12,8 +12,8 @@ while True:
         continue
 
     if len(patente.strip("")) != 6:
-    print("La patente debe tener 6 digitos. Intente de nuevo.")
+        print("La patente debe tener 6 digitos. Intente de nuevo.")
     continue    
-    x
+    
     patenteCalculator(patente)
     break
